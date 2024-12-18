@@ -90,9 +90,9 @@ var arguments = new Arguments()
     .SetFooterSpacing(23);
 ```
 
-### It is possible to generate a PDF in four ways:
+**It is possible to generate a PDF in four ways:**
 
-#### From an HTML Text
+## From an HTML Text
 
 ```csharp
 var html = 
@@ -144,14 +144,14 @@ var html =
 var byteArrayHtml = Converter.FromHtml(html, arguments);
 ```
 
-#### From Url
+## From Url
 
 ```csharp
 var url = new Uri("https://en.wikipedia.org/wiki/C_Sharp_(programming_language)");
 var byteArrayUrl = Converter.FromUrl(url), arguments);
 ```
 
-#### From an HTML template using Razor Syntax
+## From an HTML template using Razor Syntax
 
 ```csharp
 public record Product(string Name, decimal Price);
