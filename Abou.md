@@ -15,4 +15,4 @@ There are many other parameters to configure the conversion, such as page size, 
 
 However, it is important to note that [wkhtmltopdf](https://github.com/wkhtmltopdf/wkhtmltopdf) was discontinued in 2020, with its [repository](https://github.com/wkhtmltopdf/wkhtmltopdf) archived in 2023 and no longer supported. But it is still a widely used tool that works very well.
 
-[Go to Documentation](Documentation)
+[How to Use](How to Use)
