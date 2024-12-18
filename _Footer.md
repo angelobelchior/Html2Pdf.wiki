@@ -1,1 +1,1 @@
-[How to Use](https://github.com/angelobelchior/Html2Pdf/wiki/How-to-Use) | [Running on Docker](https://github.com/angelobelchior/Html2Pdf/wiki/Running-on-Docker)
+[How to Use](https://github.com/angelobelchior/Html2Pdf/wiki/How-to-Use) | [Running on Docker](https://github.com/angelobelchior/Html2Pdf/wiki/Running-on-Docker) | [How to run the code locally](https://github.com/angelobelchior/Html2Pdf/wiki/How-to-run-the-code-locally)
