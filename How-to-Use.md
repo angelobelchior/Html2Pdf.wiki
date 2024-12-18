@@ -1,10 +1,8 @@
-# How to Install
+Nuget Package:
 
 ```
 dotnet add package Html2Pdf.Lib
 ```
-
-# How to Use
 
 First, we need to define the conversion parameters. For this, we use the [Arguments class](https://github.com/angelobelchior/Html2Pdf/blob/main/src/Arguments.cs).
 
