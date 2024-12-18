@@ -251,3 +251,5 @@ for (int i = 0; i < byteArrayRazorTemplateList.Count; i++)
     ...
 }
 ```
+
+[Running on Docker](https://github.com/angelobelchior/Html2Pdf/wiki/Running-on-Docker)
