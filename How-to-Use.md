@@ -92,7 +92,7 @@ var arguments = new Arguments()
 
 **It is possible to generate a PDF in four ways:**
 
-## From an HTML Text
+## HTML Text
 
 ```csharp
 var html = 
@@ -144,14 +144,14 @@ var html =
 var byteArrayHtml = Converter.FromHtml(html, arguments);
 ```
 
-## From Url
+## Url
 
 ```csharp
 var url = new Uri("https://en.wikipedia.org/wiki/C_Sharp_(programming_language)");
 var byteArrayUrl = Converter.FromUrl(url), arguments);
 ```
 
-## From an HTML template using Razor Syntax
+## HTML template using Razor Syntax
 
 ```csharp
 public record Product(string Name, decimal Price);
@@ -221,7 +221,8 @@ var order = new Order("Roberto Rivellino", "Rua São Jorge, 777", "+55 11 912345
 var byteArrayRazorTemplate = Converter.FromRazorTemplate(razorTemplate, order, arguments);
 ```
 
-#### From an HTML template using Razor Syntax in Batch
+## HTML template using Razor Syntax in Batch
+
 ```csharp
 var order1 = new Order("Roberto Rivellino", "Rua São Jorge, 777", "+55 11 912345678", [
     new("Product 1", 9.99m),
